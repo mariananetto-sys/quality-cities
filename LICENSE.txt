@@ -1,0 +1,62 @@
+QUALITY: CITIES - LICENÇA DE USO
+
+Copyright (c) 2026 Quality Studios. Todos os direitos reservados.
+
+Ao baixar, instalar ou jogar Quality: Cities (o "Jogo"), você concorda com
+estas regras. Se não concordar, não use o Jogo.
+
+1. O QUE VOCÊ PODE FAZER
+   a) Baixar o Jogo das fontes oficiais (item 3) e jogar nos seus próprios
+      aparelhos, para uso pessoal e sem fins comerciais.
+   b) Gravar e publicar vídeos, transmissões ao vivo, capturas de tela e
+      textos sobre o Jogo, inclusive em canais monetizados, desde que não
+      entregue o Jogo em si a ninguém.
+   c) Guardar uma cópia de segurança do arquivo que você mesmo baixou.
+
+2. O QUE VOCÊ NÃO PODE FAZER
+   a) Copiar, hospedar ou distribuir o Jogo (zip, exe, apk ou qualquer parte
+      dele) em outros sites, lojas, pastas compartilhadas, torrents ou
+      pacotes, nem de graça. Isso vale para o Jogo inteiro e para pedaços.
+   b) Vender, alugar, emprestar, sublicenciar ou cobrar por acesso ao Jogo.
+   c) Piratear o Jogo: criar, divulgar ou usar cópias não autorizadas,
+      cracks, chaves falsas ou qualquer meio de burlar esta licença.
+   d) Descompilar, desmontar, extrair os arquivos do executável ou fazer
+      engenharia reversa, salvo no que a lei expressamente permitir.
+   e) Modificar o Jogo, ou criar jogos, mods ou versões derivadas que usem
+      o código, os textos, as animações, as músicas escolhidas, o design da
+      interface, as logos ou qualquer outro conteúdo original do Jogo.
+   f) Copiar o Jogo para publicá-lo como se fosse seu, ou remover avisos de
+      direitos autorais e créditos.
+   g) Usar o nome "Quality: Cities", "Quality Studios" ou as logos de forma
+      que faça parecer que uma cópia ou um produto seu é o original ou é
+      apoiado por nós.
+
+3. FONTES OFICIAIS
+   O Jogo só é distribuído por:
+   - https://quality-cities.vercel.app
+   - https://lucas34213.itch.io/quality-cities
+   Qualquer cópia vinda de outro lugar não é autorizada, pode estar alterada
+   e pode conter vírus.
+
+4. MATERIAIS DE TERCEIROS
+   O Jogo usa materiais de outros autores (motor Godot, modelos 3D, sons e
+   músicas), listados nos créditos do Jogo e em
+   https://quality-cities.vercel.app/creditos. Cada um continua com a licença
+   do seu autor. Esta licença protege o que é original do Quality Studios e
+   não tira nenhum direito que as licenças desses autores dão sobre os
+   materiais deles.
+
+5. SEM GARANTIA
+   O Jogo está em acesso antecipado e é entregue "como está", sem garantia de
+   funcionamento. O Quality Studios não responde por perdas ou danos que
+   venham do uso do Jogo, na extensão permitida pela lei.
+
+6. SE ESTAS REGRAS FOREM QUEBRADAS
+   Sua licença termina na hora. O Quality Studios pode pedir a retirada de
+   cópias não autorizadas e tomar as medidas previstas na lei, incluindo a
+   Lei de Direitos Autorais (Lei 9.610/1998) e a Lei do Software (Lei
+   9.609/1998).
+
+7. CONTATO
+   Para pedir permissão para algo que esta licença não permite, escreva pela
+   página do Jogo em https://lucas34213.itch.io/quality-cities
